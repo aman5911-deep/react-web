@@ -1,290 +1,344 @@
-# 🎫 EventBook - Event Booking Web App
+# 🎫 Event Booking Web App
 
-A modern, fully responsive React-based event booking platform built with Vite, Tailwind CSS, and Context API. EventBook allows users to browse events, filter by category, sort by price, manage a shopping cart, and create new events—all with a smooth, intuitive user interface optimized for mobile, tablet, and desktop devices.
+A modern, fully responsive React event booking application built with **React 19**, **TypeScript**, **Vite**, **React Router**, **Tailwind CSS**, and **Context API**. This project demonstrates core React concepts including component composition, state management, routing, and responsive design.
 
-## ✨ Features
+---
 
-- **Event Listing & Discovery**: Browse a curated list of events with detailed information including date, time, location, and pricing
-- **Smart Filtering**: Filter events by category (Technology, Design, Business, Marketing, Education, Entertainment)
-- **Price Sorting**: Sort events by price in both ascending and descending order for flexible browsing
-- **Shopping Cart Management**: Add events to cart with quantity selection, view cart, remove items, and manage bookings using React Context API
-- **Event Details Page**: View comprehensive event information with availability status and booking interface
-- **Create Events**: Add new events to the platform with a validated form including title, description, date, time, location, price, and category
-- **Real-time Cart Badge**: Dynamic cart counter in navigation updates instantly as items are added/removed
-- **Responsive Design**: Fully optimized for mobile (320px+), tablet, and desktop with Tailwind CSS utility classes
-- **Booking Cart**: Complete cart management system with tax calculation (10%), order summary, and checkout simulation
-- **Indian Market Localization**: Currency in Indian Rupees (₹) and dates formatted as DD-MM-YYYY
-- **Success Toast Notifications**: User feedback messages for cart additions and booking confirmations
-- **Empty States**: Helpful messaging when no events are found or cart is empty
+## 📋 Project Overview
+
+Event Booking Web App is a single-page application that allows users to:
+- Browse a curated list of events
+- Filter events by category and sort by price
+- View detailed event information
+- Add events to a shopping cart
+- Manage cart items with quantity adjustments
+- Create new events
+- Complete a booking checkout process
+
+**Perfect for**: Portfolio, internship assignment, and learning modern React development practices.
+
+---
+
+## ✅ Deliverables Checklist
+
+- [x] **Event Listing Page** - Display events in a responsive grid with category filtering
+- [x] **Event Details Page** - View complete event information with booking interface
+- [x] **Shopping Cart Management** - Full cart functionality using React Context API
+- [x] **Price Sorting** - Sort events by price (Low to High, High to Low)
+- [x] **Create Event Feature** - Form to add new events to the platform
+- [x] **Responsive Design** - Mobile, tablet, and desktop optimization with Tailwind CSS
+- [x] **Real-time Cart Badge** - Dynamic cart counter in navigation
+- [x] **Form Validation** - Input validation on Create Event form
+- [x] **Success Notifications** - Toast messages for user feedback
+- [x] **Context API State Management** - Global state for events and cart
+
+---
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |-----------|---------|
-| **React 19** | UI library with hooks and functional components |
-| **TypeScript** | Type-safe development with comprehensive interface definitions |
-| **Vite 7** | Lightning-fast build tool and dev server |
-| **React Router v7** | Client-side routing and navigation |
-| **Tailwind CSS v3** | Utility-first styling with responsive design utilities |
-| **Context API** | State management for events and shopping cart |
-| **PostCSS** | CSS processing with Autoprefixer support |
+| **React 19** | UI library with hooks |
+| **TypeScript** | Type-safe development |
+| **Vite 7** | Fast build tool & dev server |
+| **React Router v7** | Client-side routing |
+| **Tailwind CSS v3** | Responsive styling |
+| **Context API** | Global state management |
 
-## 📦 Installation & Setup
+---
+
+## 🚀 Setup Instructions
 
 ### Prerequisites
-- **Node.js** (v16 or higher recommended)
+- **Node.js** (v16 or higher)
 - **npm** (comes with Node.js)
-- **Git** (for cloning the repository)
 
-### Step-by-Step Installation
+### Installation & Running
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/yourusername/eventbook.git
-   cd eventbook
-   ```
+**Step 1: Clone the Repository**
+```bash
+git clone https://github.com/your-username/react-web.git
+cd react-web
+```
 
-2. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-   This will install all required packages including React, Vite, Tailwind CSS, React Router, and development dependencies.
+**Step 2: Install Dependencies**
+```bash
+npm install
+```
 
-3. **Start the Development Server**
-   ```bash
-   npm run dev
-   ```
-   The application will start on `http://localhost:5173` (or the next available port if 5173 is in use).
-
-4. **Build for Production**
-   ```bash
-   npm run build
-   ```
-   Creates an optimized production bundle in the `dist/` directory.
-
-5. **Preview Production Build**
-   ```bash
-   npm run preview
-   ```
-   Serves the production build locally for testing.
-
-### Environment Setup Verification
-
-After installation, verify everything is working:
+**Step 3: Start Development Server**
 ```bash
 npm run dev
 ```
 
-Open your browser and navigate to `http://localhost:5173`. You should see:
-- Navigation bar with EventBook logo, Events, Create, and Cart links
-- Event listing page with sample events
-- Filter and sort functionality working
-- Cart functionality operational
+The app will open at `http://localhost:5173` (or next available port)
+
+**Step 4: Build for Production** (Optional)
+```bash
+npm run build
+```
+
+---
 
 ## 📸 Screenshots
 
-### Homepage - Event Listing
-![Event Listing](https://via.placeholder.com/800x500?text=Event+Listing+Page)
-*Browse all available events with category filtering and price sorting options*
+| Page | Preview |
+|------|---------|
+| **Home Page** | ![Home](https://github.com/aman5911-deep/react-web/raw/main/docs/screenshots/event_page.png) |
+| **Event Details** | ![Details](https://github.com/aman5911-deep/react-web/raw/main/docs/screenshots/view_details.png) |
+| **Booking Cart** | ![Cart](https://github.com/aman5911-deep/react-web/raw/main/docs/screenshots/cart.png) |
+| **Create Event** | ![Create](https://github.com/aman5911-deep/react-web/raw/main/docs/screenshots/create_event.png) |
 
-### Event Details Page
-![Event Details](https://via.placeholder.com/800x500?text=Event+Details+Page)
-*View comprehensive event information and book tickets with quantity selection*
+*Replace placeholder URLs above with actual screenshots of your app*
 
-### Shopping Cart
-![Shopping Cart](https://via.placeholder.com/800x500?text=Shopping+Cart+Page)
-*Manage your bookings with item removal, quantity adjustment, and checkout*
+---
 
-### Mobile Responsive
-![Mobile View](https://via.placeholder.com/400x700?text=Mobile+Responsive+Design)
-*Fully optimized experience on mobile devices with responsive layouts*
-
-### Create Event Form
-![Create Event](https://via.placeholder.com/800x500?text=Create+Event+Form)
-*Add new events to the platform with validated form inputs and image preview*
-
-## 📁 Folder Structure
+## 📁 Project Structure
 
 ```
-eventbook/
-├── public/
-│   └── events.json                 # Mock event data (6 sample events)
-│
+react-web/
 ├── src/
 │   ├── components/
-│   │   ├── Navigation.tsx          # Header navigation with cart badge
-│   │   ├── EventCard.tsx           # Reusable event card component
-│   │   └── Button.tsx              # Reusable button with variants (primary, secondary, danger)
+│   │   ├── Navigation.tsx       # Header with cart badge
+│   │   ├── EventCard.tsx        # Event card component
+│   │   └── Button.tsx           # Reusable button component
 │   │
 │   ├── context/
-│   │   ├── EventContext.tsx        # Event state management
-│   │   │   ├── Event type definition
-│   │   │   ├── EventProvider component
-│   │   │   ├── useEvents hook
-│   │   │   └── addEvent function for creating new events
-│   │   │
-│   │   └── BookingContext.tsx      # Shopping cart state management
-│   │       ├── CartItem type definition
-│   │       ├── BookingProvider component
-│   │       ├── useBookingCart hook
-│   │       ├── addToCart (prevents duplicates, manages quantity)
-│   │       ├── removeFromCart function
-│   │       ├── updateQuantity function
-│   │       └── calculateTotal function
+│   │   ├── EventContext.tsx     # Event state management
+│   │   └── BookingContext.tsx   # Cart state management
 │   │
 │   ├── pages/
-│   │   ├── EventList.tsx           # Main event listing with filters and sorting
-│   │   ├── EventDetails.tsx        # Individual event details and booking
-│   │   ├── BookingCart.tsx         # Shopping cart display and management
-│   │   └── CreateEvent.tsx         # Form to create and add new events
+│   │   ├── EventList.tsx        # Event listing & filtering
+│   │   ├── EventDetails.tsx     # Event details & booking
+│   │   ├── BookingCart.tsx      # Shopping cart page
+│   │   └── CreateEvent.tsx      # Create event form
 │   │
-│   ├── hooks/
-│   │   └── useBooking.ts           # Custom hook for booking logic
-│   │
-│   ├── App.tsx                     # Main app component with routing
-│   ├── main.tsx                    # React entry point
-│   ├── App.css                     # Global app styles
-│   ├── index.css                   # Global styles
-│   └── types.ts                    # Centralized type definitions
+│   ├── App.tsx                  # Main app with routing
+│   ├── main.tsx                 # Entry point
+│   └── index.css                # Global styles
 │
-├── package.json                    # Project dependencies and scripts
-├── tailwind.config.js              # Tailwind CSS configuration
-├── postcss.config.js               # PostCSS configuration
-├── tsconfig.json                   # TypeScript configuration
-├── tsconfig.app.json               # App-specific TypeScript settings
-├── vite.config.ts                  # Vite bundler configuration
-├── eslint.config.js                # ESLint configuration
-└── README.md                        # This file
+├── public/
+│   └── events.json              # Mock event data
+│
+├── package.json
+├── tailwind.config.js
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
 ```
 
-## 🎯 Component Architecture
+---
 
-### Context Providers
-The app uses React Context API for global state management:
+## 🏗️ Architecture & Design Decisions
 
-**EventContext**: Manages all event data
-- Stores array of events fetched from `public/events.json`
-- Provides `useEvents()` hook for accessing events throughout the app
-- Supports adding new events via `addEvent()` function
-- Initializes with 6 sample events in Indian cities
+### Context API for State Management
 
-**BookingContext**: Manages shopping cart
-- Stores cart items with quantity tracking
-- Prevents duplicate items (increments quantity instead)
-- Provides `useBookingCart()` hook for cart operations
+The app uses **React Context API** for global state management instead of prop drilling:
+
+**EventContext**
+- Manages all event data
+- Provides `useEvents()` hook
+- Contains `addEvent()` function for creating new events
+- Initializes with 6 sample events
+
+**BookingContext**
+- Manages shopping cart state
+- Provides `useBookingCart()` hook
+- Prevents duplicate items by incrementing quantity
 - Calculates totals with 10% tax
-- Updates cart badge in navigation in real-time
 
-### Component Hierarchy
+```tsx
+// Usage Example
+const { events } = useEvents();
+const { cart, addToCart } = useBookingCart();
+```
+
+### Tailwind CSS for Styling
+
+All styling uses **Tailwind CSS v3** utility classes:
+- Responsive design with `sm:`, `md:`, `lg:` breakpoints
+- No custom CSS files needed (except global index.css)
+- Color scheme: Blue (#0066CC) and Purple gradients
+- Mobile-first approach for optimal performance
+
+**Responsive Breakpoints**:
+- Mobile: < 640px
+- Tablet: 640px - 1024px  
+- Desktop: > 1024px
+
+### Component Architecture
+
 ```
 App
-├── Navigation (uses useBookingCart)
+├── Navigation (useBookingCart)
 ├── Routes
-│   ├── EventList
-│   │   ├── EventCard (uses useEvents, links to EventDetails)
-│   │   └── Sorting/Filtering controls
-│   ├── EventDetails (uses useParams, useEvents, useBookingCart, Button)
-│   ├── BookingCart (uses useBookingCart, Button)
-│   └── CreateEvent (uses useEvents, Button)
+│   ├── EventList (useEvents)
+│   ├── EventDetails (useParams, useEvents, useBookingCart)
+│   ├── BookingCart (useBookingCart)
+│   └── CreateEvent (useEvents)
 ```
 
-## 🚀 Key Features Explained
+---
 
-### Smart Cart Management
-- Prevents adding duplicate events (instead increases quantity)
-- Calculates subtotal, tax (10%), and total automatically
-- Real-time cart count displayed in navigation badge
-- Quantity adjustment with +/- buttons
-- One-click item removal
-- Empty cart state with call-to-action
+## 🎯 Key Features Explained
 
-### Responsive Design Breakpoints
-- **Mobile (< 640px)**: Optimized spacing, stacked layouts, touch-friendly buttons
-- **Tablet (640px - 1024px)**: 2-column grids, adjusted padding
-- **Desktop (> 1024px)**: Full 3-column grids, expanded sidebars, optimal spacing
+### 1. **Event Listing & Filtering**
+- Display events in a responsive 3-column grid
+- Filter by category (Technology, Design, Business, etc.)
+- Real-time filtering without page reload
 
-### Form Validation
-- Required field validation on Create Event form
-- Image URL validation with fallback placeholder
-- Date and time input validation
+### 2. **Price Sorting**
+- Sort ascending: Low to High
+- Sort descending: High to Low
+- Works seamlessly with category filter
+
+### 3. **Event Details Page**
+- View complete event information
+- Select ticket quantity
+- Real-time price calculation
+- Add to cart with success notification
+
+### 4. **Shopping Cart**
+- View all added events
+- Adjust quantities with +/- buttons
+- Remove individual items
+- Calculate subtotal, tax (10%), and total
+- Checkout simulation
+- Empty cart state with helpful message
+
+### 5. **Create Event**
+- Form with validation
+- Required fields: Title, Date, Time, Location, Price, Seats
 - Category selection dropdown
-- Success message on form submission
+- Image URL preview
+- Success message on creation
 
-## 💾 Sample Events Data
+### 6. **Responsive Design**
+- Mobile-optimized navigation
+- Touch-friendly buttons
+- Adaptive spacing and sizing
+- Works on all devices
 
-The app comes with 6 mock events in `public/events.json`:
-- React Conference (Technology)
-- UI/UX Workshop (Design)
-- Business Networking (Business)
-- Digital Marketing Summit (Marketing)
-- JavaScript Masterclass (Education)
-- Comedy Show (Entertainment)
+---
 
-All events are set in Indian cities (Bangalore, Mumbai, Delhi, Pune, Hyderabad, Kolkata) with rupee pricing.
+## 💡 Learning Concepts Demonstrated
 
-## 🎨 Styling Approach
+- ✅ React Hooks: `useState`, `useEffect`, `useContext`
+- ✅ Context API: Global state management
+- ✅ React Router: Dynamic routing with `useParams`
+- ✅ TypeScript: Type-safe interfaces and types
+- ✅ Form Handling: Controlled inputs and validation
+- ✅ Responsive Design: Mobile-first Tailwind CSS
+- ✅ Component Composition: Reusable components
+- ✅ Conditional Rendering: Loading, error states
+- ✅ Event Handling: Click, change, submit events
+- ✅ Array Methods: map, filter, find, reduce
 
-This project uses **Tailwind CSS v3** utility classes for styling:
-- No custom CSS files required (except global index.css)
-- Responsive utilities: `sm:`, `md:`, `lg:`, `xl:` prefixes
-- Color scheme: Blue (#0066CC) and Purple gradients
-- Consistent spacing scale: 4px base unit
-- Pre-built component patterns: cards, buttons, forms, modals
-
-## 📱 Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
-
-## 🔄 Development Workflow
-
-1. **Make Changes**: Edit files in `src/` directory
-2. **Hot Module Replacement**: Changes automatically reflect in browser
-3. **Type Checking**: TypeScript catches type errors in real-time
-4. **Linting**: ESLint ensures code quality (run: `npm run lint`)
-5. **Build**: Test production build with `npm run build`
-
-## 📚 Learning Concepts Used
-
-- **React Hooks**: `useState`, `useEffect`, `useContext`, `useParams`, `useNavigate`
-- **Context API**: Global state management without prop drilling
-- **React Router**: Dynamic routing with URL parameters
-- **TypeScript**: Type safety with interfaces and types
-- **Tailwind CSS**: Responsive design with utility classes
-- **Component Composition**: Reusable components with props
-- **Form Handling**: Controlled inputs and form validation
+---
 
 ## 🐛 Troubleshooting
 
-### Port Already in Use
-If port 5173 is in use, Vite automatically tries 5174, 5175, etc.
+**Port 5173 is already in use**
+- Vite will automatically use the next available port (5174, 5175, etc.)
 
-### Styling Not Applying
+**Styling not updating**
 - Clear browser cache: `Ctrl+Shift+Delete`
-- Rebuild Tailwind: Already configured in `tailwind.config.js`
+- Restart dev server: `npm run dev`
 
-### Images Not Loading
-- Check image URLs are valid and accessible
-- Fallback placeholder automatically displays for broken images
+**Images not loading**
+- Check image URLs are valid
+- Fallback placeholder displays for broken images
 
-### Cart Not Updating
-- Ensure you're using the correct hook: `useBookingCart()`
-- Check that BookingProvider wraps the app in `App.tsx`
+---
+
+## 📦 Dependencies
+
+```json
+{
+  "react": "^19.2.0",
+  "react-dom": "^19.2.0",
+  "react-router-dom": "^7.10.1",
+  "typescript": "^5.7.2",
+  "tailwindcss": "^3.x"
+}
+```
+
+---
+
+## 📄 Sample Events
+
+The app includes 6 mock events in `public/events.json`:
+
+1. **React Conference 2025** (Technology) - Bangalore
+2. **Web Design Workshop** (Design) - Mumbai
+3. **JavaScript Masterclass** (Technology) - Delhi
+4. **UX/UI Design Summit** (Design) - Pune
+5. **Business Networking** (Business) - Hyderabad
+6. **Comedy Show** (Entertainment) - Kolkata
+
+All events feature:
+- Realistic pricing in Indian Rupees (₹)
+- Dates in DD-MM-YYYY format
+- High-quality images from Unsplash
+- Detailed descriptions
+
+---
+
+## 🚀 Future Enhancements
+
+- [ ] Backend API integration
+- [ ] User authentication & login
+- [ ] Payment gateway integration
+- [ ] Order history page
+- [ ] Event search functionality
+- [ ] User reviews & ratings
+- [ ] Email confirmations
+- [ ] Admin dashboard
+- [ ] Database persistence
+- [ ] Deployment to Vercel/Netlify
+
+---
+
+## 📚 Resources & References
+
+- [React Documentation](https://react.dev)
+- [React Router Guide](https://reactrouter.com)
+- [Tailwind CSS Docs](https://tailwindcss.com/docs)
+- [Vite Guide](https://vitejs.dev/guide/)
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
+
+---
+
+## 📝 Assignment Completion
+
+This project was completed as a **React Internship Assignment** and includes:
+
+✅ Multi-page application with React Router  
+✅ Global state management with Context API  
+✅ Responsive design with Tailwind CSS  
+✅ TypeScript for type safety  
+✅ Reusable components  
+✅ Form handling & validation  
+✅ Professional code structure  
+
+---
+
+## 👨‍💻 Author
+
+Created as a comprehensive React learning project demonstrating modern web development practices.
+
+---
 
 ## 📄 License
 
 This project is open source and available under the MIT License.
 
-## 👨‍💻 Author
-
-Created as a comprehensive React learning project demonstrating modern web development practices with Vite, React Router, Tailwind CSS, and Context API state management.
-
 ---
 
-**Happy booking! 🎉**
+## 🎉 Thank You!
 
-For questions or suggestions, feel free to open an issue or submit a pull request.
+Thank you for reviewing this project. Feel free to reach out with feedback or questions!
+
+**Live Demo**: [Add deployed link here]  
+**Repository**: [https://github.com/your-username/react-web](https://github.com/your-username/react-web)
 ```
